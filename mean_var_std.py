@@ -40,3 +40,15 @@ def calculate(list):
     }
 
     return calculations
+
+
+''' Key Details:
+
+    axis=0 vs axis=1:
+        In Numpy, axis=0 runs vertically down the rows (collapsing them to find column statistics),
+        which maps to the project's requirement for "axis1". axis=1 runs horizontally across columns, mapping to "axis2".
+
+    .tolist() and .item():
+        Dictated by the requirement that outputs cannot be Numpy data types. .tolist() converts arrays back to standard
+        Python lists, and .item() converts a single Numpy scalar into a native Python number (like float or int).
+'''
